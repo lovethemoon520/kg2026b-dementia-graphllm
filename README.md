@@ -32,7 +32,12 @@ module. Built for the *Knowledge Graph & Cognitive Intelligence* (2026) course p
 |---|---|
 | NoKG | 0.657 |
 | KGSeq (PrimeKGL-style) | 0.756 |
-| **GraphRAG-KGL (hybrid)** | **0.81** |
+| Graph-LLM (graph transformer) | 0.759 |
+| GraphRAG-KGL (R-GCN) | 0.798 |
+| **GraphRAG-KGL (hybrid)** | **0.798** |
+
+vs KGSeq: +0.043 macro-F1, paired bootstrap/permutation with Holm correction
+$p{<}0.01$. Under full clinical panels all methods converge near 0.85.
 
 See `results/` for full per-seed metrics and statistical tests.
 
