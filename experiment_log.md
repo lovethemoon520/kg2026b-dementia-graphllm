@@ -5,7 +5,7 @@
   `edges.csv` (386 MB, 8,100,499 directed edges) + `nodes.tab` (129,375 nodes) and joined into
   `data/primekg/kg_named.csv`. The refined **DementiaHKG** subgraphs for ADNI/AIBL/NACC/PPMI were
   recovered from the authors' repository history and merged into `DementiaHKG_all.csv`
-  (57,504 edges, ~15.9k entities; 18 relation types).
+  (57,504 edges, ~8.1k entities; 18 relation types).
 - **KGE**: DistMult (dim=128, 80 epochs, lr=5e-3, margin 1.0) trained on DementiaHKG_all →
   `results/kge_dementia/`.
 - **Clinical cohort**: AIBL-style 3-class cohort (NC/MCI/AD), 1,100 patients, built by
@@ -22,7 +22,7 @@
 Stratified record-level 64/16/20 (train/val/test), seed=32, identical across all methods.
 
 ## 4. Knowledge embedding statistics
-- DementiaHKG_all: 57,504 edges, 18 relations, ~15.9k entities.
+- DementiaHKG_all: 57,504 edges, 18 relations, ~8.1k entities.
 - DistMult final train loss ≈ 0.019.
 
 ## 5. Methods compared
