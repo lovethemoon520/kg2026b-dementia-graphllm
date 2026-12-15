@@ -47,5 +47,5 @@ arrow(ax,7.6,2.3,8.2,3.2)                              # pool->fusion
 arrow(ax,2.1,4.4,8.2,4.0,color="#A0522D",conn="arc3,rad=-0.15")
 arrow(ax,9.0,2.6,9.0,1.6)
 
-plt.tight_layout(); plt.savefig("figures/framework.pdf",dpi=200); plt.savefig("figures/framework.png",dpi=200)
+plt.tight_layout(); plt.savefig("figures/framework.pdf",dpi=200); plt.savefig("figures/framework.png",dpi=200); plt.savefig("figures/framework.svg")
 print("diagram written")
