@@ -1,0 +1,22 @@
+{
+  "NoKG": {
+    "params": 2435,
+    "latency_ms": 0.0
+  },
+  "KGSeq (PrimeKGL)": {
+    "params": 108355,
+    "latency_ms": 0.012
+  },
+  "GraphLLM-GT": {
+    "params": 488195,
+    "latency_ms": 0.145
+  },
+  "R-GCN (ablation)": {
+    "params": 2237955,
+    "latency_ms": 1.487
+  },
+  "GraphRAG-KGL (ours)": {
+    "params": 2634755,
+    "latency_ms": 1.736
+  }
+}
